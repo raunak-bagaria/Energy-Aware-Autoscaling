@@ -11,6 +11,23 @@
   - [2. Deploy Energy-Aware HPA](#2-deploy-energy-aware-hpa)
   - [3. Test with different workloads](#3-test-with-different-workloads)
 
+## Citation
+Please cite our paper if it's helpful to your work!
+
+DOI: 10.1007/978-3-032-31119-1_40
+
+```bibtex
+@inproceedings{bagaria2025towards,
+  title={Towards Energy-Aware Autoscaling: An EPR-Based Framework for Kubernetes Microservices},
+  author={Bagaria, Raunak and Nayak, Rachna Ammunje and Dhanush, M and Auradkar, Prafullata},
+  booktitle={International Conference on Information and Communication Technology for Competitive Strategies},
+  pages={429--441},
+  year={2025},
+  organization={Springer}
+}
+
+```
+
 ## Installation
 
 ### 1. Create minikube cluster
